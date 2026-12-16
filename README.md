@@ -1,3 +1,5 @@
+annas-archive has been closed.
+
 # annas-archive-bot
 
 How to run:
